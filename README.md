@@ -72,12 +72,7 @@ Example test cases:
 0xFF(-1) <s 1 -> 1
 PASSB: B=0x42
 
-At the end of simulation a summary is generated:
-
-========================================
-  Results: XX passed, 0 failed
-========================================
-
+At the end of the simulation, a summary is generated.
 
 ### Requirements
 
